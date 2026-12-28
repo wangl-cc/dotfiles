@@ -4,20 +4,20 @@ portable_pkgs:
   tools:
     atuin:
       repo: atuinsh/atuin
-      tag: v18.25.1
+      tag: v18.29.0
       targets:
         darwin-aarch64:
           asset_pattern: ^atuin-aarch64-apple-darwin\.tar\.gz$
           resolved:
             asset: atuin-aarch64-apple-darwin.tar.gz
-            sha256: c2d94ae74da55c644de08ce3eedb0abd5f4a32340f3e9b8e2dade29764ac524c
+            sha256: 229223e86a7fa265c168e644a17452a63c56aaad5bed6682ed47e43aaa595ffd
             files:
               atuin: atuin-aarch64-apple-darwin/atuin
         linux-x86_64:
           asset_pattern: ^atuin-x86_64-unknown-linux-musl\.tar\.gz$
           resolved:
             asset: atuin-x86_64-unknown-linux-musl.tar.gz
-            sha256: f2bc97588d5aa91f49b992298544e13776df044cb4baf606875c7cc8444e9e00
+            sha256: 69b19c4b4eed11dcea413d1b43364cb0b31b649b9fc82ebd16d55b1f7e03eb74
             files:
               atuin: atuin-x86_64-unknown-linux-musl/atuin
       bins:
@@ -25,71 +25,71 @@ portable_pkgs:
       type: archive-files
     bat:
       repo: sharkdp/bat
-      tag: v0.26.1
+      tag: v0.27.0
       targets:
         darwin-aarch64:
           asset_pattern: ^bat-v.*-aarch64-apple-darwin\.tar\.gz$
           resolved:
-            asset: bat-v0.26.1-aarch64-apple-darwin.tar.gz
-            sha256: e30beff26779c9bf60bb541e1d79046250cb74378f2757f8eb250afddb19e114
+            asset: bat-v0.27.0-aarch64-apple-darwin.tar.gz
+            sha256: 3bd50d70e1a2c52c57b4ffaaee3113595ec970604bf1b4e2e0992e3e1752c23b
             files:
-              bat: bat-v0.26.1-aarch64-apple-darwin/bat
+              bat: bat-v0.27.0-aarch64-apple-darwin/bat
         linux-x86_64:
           asset_pattern: ^bat-v.*-x86_64-unknown-linux-musl\.tar\.gz$
           resolved:
-            asset: bat-v0.26.1-x86_64-unknown-linux-musl.tar.gz
-            sha256: 0dcd8ac79732c0d5b136f11f4ee00e581440e16a44eab5b3105b611bbf2cf191
+            asset: bat-v0.27.0-x86_64-unknown-linux-musl.tar.gz
+            sha256: 350b244087c555d316f82c3c2ee45e3273b4dac2530890be892452eb8aa3d22c
             files:
-              bat: bat-v0.26.1-x86_64-unknown-linux-musl/bat
+              bat: bat-v0.27.0-x86_64-unknown-linux-musl/bat
       bins:
         bat: '{assetStem}/bat'
       type: archive-files
     chezmoi:
       repo: twpayne/chezmoi
-      tag: v2.74.1
+      tag: v2.75.0
       targets:
         darwin-aarch64:
           asset_pattern: ^chezmoi-darwin-arm64$
           resolved:
             asset: chezmoi-darwin-arm64
-            sha256: 39d3cea7b9954ebbeddc7832edc7dd313a3902d72f468a4ab85ff1f2c2375a6d
+            sha256: 8aeeaf0126ec7d9e8d0117349925a375238469c6fb34564f6634d2818144d78e
         linux-x86_64:
           asset_pattern: ^chezmoi-linux-amd64-musl$
           resolved:
             asset: chezmoi-linux-amd64-musl
-            sha256: daea5b14035b8a77553d80f4348225b8bb8cbdddb24ea6f699b88976f600029d
+            sha256: 972cfaba0a84513791040c004fe670608ca7569c3d1fae96e06f37065559784e
       type: file
       bin: chezmoi
     delta:
       repo: dandavison/delta
-      tag: 0.21.2
+      tag: 0.25.0
       targets:
         darwin-aarch64:
           asset_pattern: ^delta-.*-aarch64-apple-darwin\.tar\.gz$
           resolved:
-            asset: delta-0.21.2-aarch64-apple-darwin.tar.gz
-            sha256: ac78b8953c5087852437bfa0abfcc7908db1f7a7b7ab0e39e114a9454bb335a4
+            asset: delta-0.25.0-aarch64-apple-darwin.tar.gz
+            sha256: a18a04a2f09b20851e56b51c7ef85aafe47a241fdd223b9e1936f3ba3f17d35d
             files:
-              delta: delta-0.21.2-aarch64-apple-darwin/delta
+              delta: delta-0.25.0-aarch64-apple-darwin/delta
         linux-x86_64:
           asset_pattern: ^delta-.*-x86_64-unknown-linux-musl\.tar\.gz$
           resolved:
-            asset: delta-0.21.2-x86_64-unknown-linux-musl.tar.gz
-            sha256: d4c55c9b9991c308cad84412e8a8afdc990779e4dd021f6ebb277a4249719b9f
+            asset: delta-0.25.0-x86_64-unknown-linux-musl.tar.gz
+            sha256: 40a419159a6edcc8f8e23cdb68c7cbc6bb3648410e3d0261f680894ce57e9960
             files:
-              delta: delta-0.21.2-x86_64-unknown-linux-musl/delta
+              delta: delta-0.25.0-x86_64-unknown-linux-musl/delta
       bins:
         delta: '{assetStem}/delta'
       type: archive-files
     fastfetch:
       repo: fastfetch-cli/fastfetch
-      tag: 2.71.0
+      tag: 2.73.1
       targets:
         darwin-aarch64:
           asset_pattern: ^fastfetch-macos-(aarch64|universal)\.tar\.gz$
           resolved:
             asset: fastfetch-macos-universal.tar.gz
-            sha256: 6e503980ac268b072259f00e5c439eb90a420535f3593704c096b5b3bea64199
+            sha256: 3719dd5eae0867bae61a088496ca35a3acc6bf7a798e5f692399fc6ee5443368
             files:
               fastfetch: usr/bin/fastfetch
               flashfetch: usr/bin/flashfetch
@@ -97,7 +97,7 @@ portable_pkgs:
           asset_pattern: ^fastfetch-linux-amd64\.tar\.gz$
           resolved:
             asset: fastfetch-linux-amd64.tar.gz
-            sha256: abf5c99a3702cce8d3c7fa2cccd3ac205076ae0f2e45bced24a42a68821702d6
+            sha256: 2d767ae15277135cb3eafb9b2b03db1f59670b6722bf70a4defbdff2a86ec30e
             files:
               fastfetch: usr/bin/fastfetch
               flashfetch: usr/bin/flashfetch
@@ -129,20 +129,20 @@ portable_pkgs:
       type: archive-files
     fzf:
       repo: junegunn/fzf
-      tag: v0.75.0
+      tag: v0.77.0
       targets:
         darwin-aarch64:
           asset_pattern: ^fzf-.*-darwin_arm64\.tar\.gz$
           resolved:
-            asset: fzf-0.75.0-darwin_arm64.tar.gz
-            sha256: 1e76698eb481436e42119bea6aa6e2bd9552ff090789d769c286e3c3a4e0ded6
+            asset: fzf-0.77.0-darwin_arm64.tar.gz
+            sha256: f43e590fdba241a84b4414fce7d81dba0dce74fd03a4e58ce27f9598940d9483
             files:
               fzf: fzf
         linux-x86_64:
           asset_pattern: ^fzf-.*-linux_amd64\.tar\.gz$
           resolved:
-            asset: fzf-0.75.0-linux_amd64.tar.gz
-            sha256: 0d6640f83582d991cf429754baad64b07e3a4e439a6019670f4b91da1314141c
+            asset: fzf-0.77.0-linux_amd64.tar.gz
+            sha256: 20d43040c0e5f188a0c7b24590dd77b7a8ad511dadd37407312ecbdeb7a28831
             files:
               fzf: fzf
       bins:
@@ -150,41 +150,41 @@ portable_pkgs:
       type: archive-files
     gh:
       repo: cli/cli
-      tag: v2.105.0
+      tag: v2.108.0
       targets:
         darwin-aarch64:
           asset_pattern: ^gh_.*_macOS_arm64\.zip$
           resolved:
-            asset: gh_2.105.0_macOS_arm64.zip
-            sha256: 2a5d03103ae444927383b93d9ffd65579a26e2eb900ce1cf11f55258d5319ded
+            asset: gh_2.108.0_macOS_arm64.zip
+            sha256: 1d64e18a3b08c9c22109179b4c7e71efee59851afdcf36a67f0dbedbb77dc509
             files:
-              gh: gh_2.105.0_macOS_arm64/bin/gh
+              gh: gh_2.108.0_macOS_arm64/bin/gh
         linux-x86_64:
           asset_pattern: ^gh_.*_linux_amd64\.tar\.gz$
           resolved:
-            asset: gh_2.105.0_linux_amd64.tar.gz
-            sha256: 79e7ab5db738c48777b696e374f8b428f0647debfb424f44d2f426370407fe2f
+            asset: gh_2.108.0_linux_amd64.tar.gz
+            sha256: 09e70fd99387e52be0194131aafbac111d3404970ccc0a936f77654bba5f691e
             files:
-              gh: gh_2.105.0_linux_amd64/bin/gh
+              gh: gh_2.108.0_linux_amd64/bin/gh
       bins:
         gh: '{assetStem}/bin/gh'
       type: archive-files
     lazygit:
       repo: jesseduffield/lazygit
-      tag: v0.66.3
+      tag: v0.69.0
       targets:
         darwin-aarch64:
           asset_pattern: ^lazygit_.*_darwin_arm64\.tar\.gz$
           resolved:
-            asset: lazygit_0.66.3_darwin_arm64.tar.gz
-            sha256: 6873e6b7a538b521c4d7ff3f76ec49e6dcafa41e6053a6aae33c12f62663e163
+            asset: lazygit_0.69.0_darwin_arm64.tar.gz
+            sha256: 244401b25c72483ca2dba9d82d0f1bcc966d8a9447416248e40fcfda02afd71c
             files:
               lazygit: lazygit
         linux-x86_64:
           asset_pattern: ^lazygit_.*_linux_x86_64\.tar\.gz$
           resolved:
-            asset: lazygit_0.66.3_linux_x86_64.tar.gz
-            sha256: 0a23f429a95f0d09db298b3c291536d818de066aa5a85c255806f0490ff6656b
+            asset: lazygit_0.69.0_linux_x86_64.tar.gz
+            sha256: d4455e225c3bf0647175fec5469ba0bd0e356f165d6606c0ea7691d7d1f08108
             files:
               lazygit: lazygit
       bins:
@@ -213,41 +213,41 @@ portable_pkgs:
       type: archive-files
     rg:
       repo: BurntSushi/ripgrep
-      tag: 15.2.0
+      tag: 16.0.0
       targets:
         darwin-aarch64:
           asset_pattern: ^ripgrep-.*-aarch64-apple-darwin\.tar\.gz$
           resolved:
-            asset: ripgrep-15.2.0-aarch64-apple-darwin.tar.gz
-            sha256: 3750b2e93f37e0c692657da574d7019a101c0084da05a790c83fd335bad973e4
+            asset: ripgrep-16.0.0-aarch64-apple-darwin.tar.gz
+            sha256: 5a145656d5067144001bfce6648767fd3254599aa736f1ffdb7fb907760b8ca1
             files:
-              rg: ripgrep-15.2.0-aarch64-apple-darwin/rg
+              rg: ripgrep-16.0.0-aarch64-apple-darwin/rg
         linux-x86_64:
           asset_pattern: ^ripgrep-.*-x86_64-unknown-linux-musl\.tar\.gz$
           resolved:
-            asset: ripgrep-15.2.0-x86_64-unknown-linux-musl.tar.gz
-            sha256: 33e15bcf1624b25cdd2a55813a47a2f95dbe126268203e76aa6a585d1e7b149c
+            asset: ripgrep-16.0.0-x86_64-unknown-linux-musl.tar.gz
+            sha256: 54268ab4643c00a290a29b0086066d64b3f56236dd805ec64629a86f9bd29fd0
             files:
-              rg: ripgrep-15.2.0-x86_64-unknown-linux-musl/rg
+              rg: ripgrep-16.0.0-x86_64-unknown-linux-musl/rg
       bins:
         rg: '{assetStem}/rg'
       type: archive-files
     rtk:
       repo: rtk-ai/rtk
-      tag: v1.2.1
+      tag: v1.4.0
       targets:
         darwin-aarch64:
           asset_pattern: ^rtk-aarch64-apple-darwin\.tar\.gz$
           resolved:
             asset: rtk-aarch64-apple-darwin.tar.gz
-            sha256: 3bc2a92f1d3e404ef99c200cddcc0f4917d6c4ed5b127a751938a96f57d4ed9a
+            sha256: fc29c0490326f1a165283f5cab5a33f41849f13f1b1aec9f163dcab4715c7044
             files:
               rtk: rtk
         linux-x86_64:
           asset_pattern: ^rtk-x86_64-unknown-linux-musl\.tar\.gz$
           resolved:
             asset: rtk-x86_64-unknown-linux-musl.tar.gz
-            sha256: 75f64525711be935657a6b228d929c24bd9d1ab7d640ea374a8b913e5b5bac05
+            sha256: de84bd34266d0bcf78b7a33c94e603611ad29df3eacf8cc24cec411466d141c9
             files:
               rtk: rtk
       bins:
@@ -255,20 +255,20 @@ portable_pkgs:
       type: archive-files
     starship:
       repo: starship/starship
-      tag: v1.27.0
+      tag: v1.28.1
       targets:
         darwin-aarch64:
           asset_pattern: ^starship-aarch64-apple-darwin\.tar\.gz$
           resolved:
             asset: starship-aarch64-apple-darwin.tar.gz
-            sha256: 5362da8cb2928f98f3ce0ffda697cf0f8de70081db000dae316d6d3a404f6cf0
+            sha256: 96fa6d873e164a4a426bdf4189858c6b8ccf7d29375ca2f5b2e6f8082509c8e5
             files:
               starship: starship
         linux-x86_64:
           asset_pattern: ^starship-x86_64-unknown-linux-musl\.tar\.gz$
           resolved:
             asset: starship-x86_64-unknown-linux-musl.tar.gz
-            sha256: 10c8eb4cb3b761d9bf59ea828444c2dab36c900b7d69a69e08814b286969df89
+            sha256: e37c84a07c3ed34da273934c2474380ddac1f1c67a6593051e8a938b04e3e168
             files:
               starship: starship
       bins:
@@ -276,36 +276,36 @@ portable_pkgs:
       type: archive-files
     yq:
       repo: mikefarah/yq
-      tag: v4.54.3
+      tag: v4.55.1
       targets:
         darwin-aarch64:
           asset_pattern: ^yq_darwin_arm64$
           resolved:
             asset: yq_darwin_arm64
-            sha256: a2aebb93b5bdcb61bb76f630e42a0ef6a3ee10842a6516cd7b9e4080786ec593
+            sha256: 62907c8dd0e5b1679716271c7f9b1e21f09678f0a2d3b02cbad27d86b3189c13
         linux-x86_64:
           asset_pattern: ^yq_linux_amd64$
           resolved:
             asset: yq_linux_amd64
-            sha256: 129534601871538efe0ba4c5e62a34fb1d5f469bcb975c4fddeb467d82974973
+            sha256: 6e92be74575f4a03255b0aff9f7fcba37071a26c955387d4f62ca21ed4e190e9
       type: file
       bin: yq
     zoxide:
       repo: ajeetdsouza/zoxide
-      tag: v0.10.0
+      tag: v0.11.0
       targets:
         darwin-aarch64:
           asset_pattern: ^zoxide-.*-aarch64-apple-darwin\.tar\.gz$
           resolved:
-            asset: zoxide-0.10.0-aarch64-apple-darwin.tar.gz
-            sha256: b55ae6f2f5f23d0a6ccb3bd4eeb2af9c7e0a6556e5255c82100e40305129bbb0
+            asset: zoxide-0.11.0-aarch64-apple-darwin.tar.gz
+            sha256: 9839424d03dd917b1042f5a2382d23f8681d190542a3983c81a653265db3b1a8
             files:
               zoxide: zoxide
         linux-x86_64:
           asset_pattern: ^zoxide-.*-x86_64-unknown-linux-musl\.tar\.gz$
           resolved:
-            asset: zoxide-0.10.0-x86_64-unknown-linux-musl.tar.gz
-            sha256: 2d93385b99f3e82cf2701609a1bffcad863fbeb75aa3fe7eb6be4d29be68b1ae
+            asset: zoxide-0.11.0-x86_64-unknown-linux-musl.tar.gz
+            sha256: 566b8401ac2bf1bb8e3c7f823fc7061624b86ad330862ba99bcebd478dce19b0
             files:
               zoxide: zoxide
       bins:
@@ -329,13 +329,13 @@ portable_pkgs:
       bin: jq
     kache:
       repo: kunobi-ninja/kache
-      tag: v2.3.0
+      tag: v2.6.1
       targets:
         darwin-aarch64:
           asset_pattern: ^kache\-aarch64\-apple\-darwin\.tar\.gz$
           resolved:
             asset: kache-aarch64-apple-darwin.tar.gz
-            sha256: 66a078e0cb85f80a80a365b61a646791d6fe27f2000832194cadf06deddd6438
+            sha256: 4c5aa2cd45593a492ac9c31dcd671285e67861dab977b274daef8b392abca9da
             files:
               kache: kache
               kache-engine: kache-engine
@@ -343,7 +343,7 @@ portable_pkgs:
           asset_pattern: ^kache\-x86_64\-unknown\-linux\-musl\.tar\.gz$
           resolved:
             asset: kache-x86_64-unknown-linux-musl.tar.gz
-            sha256: 60b6c507a1bfd396baba8670e0612feb5dda2c8460c8f02644328dde64359701
+            sha256: 3a7632357b7eaa6f470bd6ed157cab92be81681c56999d5a966d721c390a9e03
             files:
               kache: kache
               kache-engine: kache-engine
@@ -353,20 +353,20 @@ portable_pkgs:
       type: archive-files
     pnpm:
       repo: pnpm/pnpm
-      tag: v12.21.0
+      tag: v12.31.0
       targets:
         darwin-aarch64:
           asset_pattern: ^pnpm-darwin-arm64[.]tar[.]gz$
           resolved:
             asset: pnpm-darwin-arm64.tar.gz
-            sha256: 5c4d73018e00dd602531ce714625594fb693cbe110e6719df2b043b0ae62ab1a
+            sha256: c8163d4856716a7bd40c0048901d6203e139da62bc113339182fdfdeed9270f9
             files:
               pnpm: pnpm
         linux-x86_64:
           asset_pattern: ^pnpm-linux-x64-musl[.]tar[.]gz$
           resolved:
             asset: pnpm-linux-x64-musl.tar.gz
-            sha256: 6dbcd9ea8ed37b5acbe279159ad0ed3a4ac614f5d7ae62d5ba51d32a85a589d7
+            sha256: 49c664edfd7c730ef41d70013c70474a852a599e2004cdcc4209a65fda3b3fe4
             files:
               pnpm: pnpm
       bins:
@@ -376,13 +376,13 @@ portable_pkgs:
       strip_components: 0
     uv:
       repo: astral-sh/uv
-      tag: 0.13.9
+      tag: 0.14.0
       targets:
         darwin-aarch64:
           asset_pattern: ^uv\-aarch64\-apple\-darwin\.tar\.gz$
           resolved:
             asset: uv-aarch64-apple-darwin.tar.gz
-            sha256: 5aeca67f2283f75235de40d0bd9c0a5bbc5fce23b6d48b3bf9fa1b2db08382ca
+            sha256: 9f29a3f22aff771cb5695eb5e3f77e359177e6d09ea0278b0aa3928ec6b63fb1
             files:
               uv: uv-aarch64-apple-darwin/uv
               uvx: uv-aarch64-apple-darwin/uvx
@@ -390,7 +390,7 @@ portable_pkgs:
           asset_pattern: ^uv\-x86_64\-unknown\-linux\-musl\.tar\.gz$
           resolved:
             asset: uv-x86_64-unknown-linux-musl.tar.gz
-            sha256: 58ccf5f1792b8a5a88d01bc910ea131a8b3db4a319a17ad5fad75e0845a3e271
+            sha256: faea6f7a44be208b108a0356a889cad02491e558920276c8622cf8c9d2caca08
             files:
               uv: uv-x86_64-unknown-linux-musl/uv
               uvx: uv-x86_64-unknown-linux-musl/uvx
@@ -421,13 +421,13 @@ portable_pkgs:
       type: archive-files
     codex:
       repo: openai/codex
-      tag: rust-v0.171.0
+      tag: rust-v0.180.0
       targets:
         darwin-aarch64:
           asset_pattern: ^codex-package-aarch64-apple-darwin\.tar\.gz$
           resolved:
             asset: codex-package-aarch64-apple-darwin.tar.gz
-            sha256: 58c88032ec446e72922d911d8f03773102da20c16a6059cf21f6744bce57f210
+            sha256: 5f97f7d00c22de7823bfd2da5561a0f76c444749b7b0917fd6ffaa33831934b1
             files:
               codex: bin/codex
               codex-code-mode-host: bin/codex-code-mode-host
@@ -435,7 +435,7 @@ portable_pkgs:
           asset_pattern: ^codex-package-x86_64-unknown-linux-musl\.tar\.gz$
           resolved:
             asset: codex-package-x86_64-unknown-linux-musl.tar.gz
-            sha256: 8391d67757496bfd14893eca6cbf0c96994bf2627566ff1f018f70600c9ef6b3
+            sha256: 2cb8bcc392ab7d5a18e767bbd7350fbd88d499ada25d6ba7baaf33dc10b70cb2
             files:
               codex: bin/codex
               codex-code-mode-host: bin/codex-code-mode-host
@@ -446,20 +446,20 @@ portable_pkgs:
       strip_components: 0
     zmx:
       repo: neurosnap/zmx
-      tag: v1.0.1
+      tag: v1.0.2
       targets:
         darwin-aarch64:
           asset_pattern: ^zmx-.*-macos-aarch64[.]tar[.]gz$
           resolved:
-            asset: zmx-1.0.1-macos-aarch64.tar.gz
-            sha256: eb062a16f6d2570958622523e9f8965d9dbb238fd417ad7be33d69025ddb661a
+            asset: zmx-1.0.2-macos-aarch64.tar.gz
+            sha256: 340732b4c4251162487e7865af05b29c45b5ebb667647452916f37253c5e6565
             files:
               zmx: zmx
         linux-x86_64:
           asset_pattern: ^zmx-.*-linux-x86_64[.]tar[.]gz$
           resolved:
-            asset: zmx-1.0.1-linux-x86_64.tar.gz
-            sha256: 47319ff9f330b65e14dc799517699d13c5f322820d08abecab99f8b18beaaa2d
+            asset: zmx-1.0.2-linux-x86_64.tar.gz
+            sha256: 2b749b04da1f09a60d08b296b0cb530408f45673bd1e26d6c004b7d96d36f4dd
             files:
               zmx: zmx
       bins:
@@ -467,22 +467,22 @@ portable_pkgs:
       type: archive-files
     dust:
       repo: bootandy/dust
-      tag: v1.2.7
+      tag: v1.2.8
       targets:
         darwin-aarch64:
           asset_pattern: ^dust-v.*-aarch64-apple-darwin\.tar\.gz$
           resolved:
-            asset: dust-v1.2.7-aarch64-apple-darwin.tar.gz
-            sha256: 38e1b3b4e5e6a5cdb044b5fdb32ea45f18dc78276711796214806f20f7705a99
+            asset: dust-v1.2.8-aarch64-apple-darwin.tar.gz
+            sha256: 829b1223d968ec84b7e0f2374971f77a9b7443d99a7dfbbaa68bc374a0fe8a93
             files:
-              dust: dust-v1.2.7-aarch64-apple-darwin/dust
+              dust: dust-v1.2.8-aarch64-apple-darwin/dust
         linux-x86_64:
           asset_pattern: ^dust-v.*-x86_64-unknown-linux-musl\.tar\.gz$
           resolved:
-            asset: dust-v1.2.7-x86_64-unknown-linux-musl.tar.gz
-            sha256: 2f1a1106f1f14c0b684b2f0a5f4482c6d53e07a871df4afc11e3b91ade300b55
+            asset: dust-v1.2.8-x86_64-unknown-linux-musl.tar.gz
+            sha256: 4480bb9a3936f23cd9a1d5681618821f7f431ae47af0794be99f2baa5a88a60f
             files:
-              dust: dust-v1.2.7-x86_64-unknown-linux-musl/dust
+              dust: dust-v1.2.8-x86_64-unknown-linux-musl/dust
       bins:
         dust: '{assetStem}/dust'
       type: archive-files
